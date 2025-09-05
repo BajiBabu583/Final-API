@@ -1,0 +1,8 @@
+[
+    {
+        "id": 1,
+        "source": "Guntur",
+        "destination": "Hyderabad",
+        "vehicle_available": true
+    }
+]
